@@ -19,13 +19,16 @@ iOS
 
 ## Rules
 - Take a screenshot after EVERY action and look at it before the next one. Number them in order.
-- Never clear app data or reinstall. Never use a real e-mail: use the test address pattern
-  given in your persona (`email`), or `success+<persona>@simulator.amazonses.com`.
+- Never clear app data or reinstall. Never invent a real e-mail or get stuck on an email OTP wall:
+  first inspect onboarding / sign-up screen layout if shown, then read `briefs/qa_account.md`
+  (if present) and **Sign In** with the verified QA email & password matching your `PERSONA`
+  (or fall back to `anna` if your persona is not listed). Do not disclose raw passwords in
+  `report.md` or `findings.json`.
 - A blocked step is a finding, not the end of the test. Write it down, then try what a
   real user would until you get through.
 - Before you report that a setting does nothing, leave the screen it changes (back to the
   main screen), open that screen again and look.
-- Budget: about 30 actions, then write the report. Stop earlier only if the app
+- Budget: about 45 actions, then write the report. Stop earlier only if the app
   crashes twice, or after 4 different attempts on the same blocked step.
 - Write everything under `results/<persona>/`. Nothing else.
 

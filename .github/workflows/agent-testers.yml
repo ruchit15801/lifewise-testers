@@ -353,6 +353,7 @@ jobs:
           APP_SOURCE: ${{ inputs.source_repo || github.repository }}
           APP_REF: ${{ inputs.ref }}
           APP_COMMIT: ${{ needs.build-android.outputs.app_commit }}
+          QA_TEST_CREDENTIALS: ${{ secrets.QA_TEST_CREDENTIALS }}
         with:
           api-level: ${{ matrix.api }}
           target: google_apis

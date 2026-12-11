@@ -2,6 +2,7 @@
 *_private.pem
 *.key
 /runs/
+briefs/qa_account.md
 node_modules/
 demo-app/android/
 demo-app/ios/
